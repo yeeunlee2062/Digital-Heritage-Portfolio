@@ -1,6 +1,6 @@
 # Contributions
 
-Roles follow the [CRediT taxonomy](https://credit.niso.org/), given in parentheses after each task. "YL" is Yeeun Lee. All projects were carried out at the Heritage Information Lab, Korea National University of Heritage, under the supervision of the lab's Principal Investigator, who also secured the funding. In each project, YL designed the research and carried it through from data modeling to implementation and evaluation, working with the partner institutions listed below.
+Roles follow the [CRediT taxonomy](https://credit.niso.org/), given in parentheses after each task. "YL" is Yeeun Lee. Projects 01–07 were carried out at the Heritage Information Lab, Korea National University of Heritage, under the supervision of the lab's Principal Investigator, who also secured the funding; project 08 is an independent case study. In each project, YL designed the research and carried it through from data modeling to implementation and evaluation, working with the partner institutions listed below.
 
 | Project | Author's role | Partner institutions |
 |---|---|---|
@@ -11,6 +11,7 @@ Roles follow the [CRediT taxonomy](https://credit.niso.org/), given in parenthes
 | [05 H+Low](05_generative-heritage-exploration/) | •&nbsp;First author<br>•&nbsp; Multimodal knowledge graph and attribute completion (data curation, methodology)<br>•&nbsp; Exploration, ranking and visualisation design (conceptualisation, software)<br>•&nbsp; Generation experiments, expert assessment and user studies (investigation)<br>•&nbsp; Manuscripts (writing) | **National Museum of Korea**: collection data and expert input on the evidence<br><br>**ETRI**: advice on the recommendation model<br><br>**Expert raters and study participants** |
 | [06 TSE collaborative environment](06_tse-collaborative-environment/) | •&nbsp; First author of the DH 2026 abstract<br>•&nbsp; Time-Space-Evidence ontology and data-entry scheme (conceptualisation, methodology)<br>•&nbsp; Knowledge graph (data curation)<br>•&nbsp; Design and implementation of the collaborative environment (software, visualisation)<br>•&nbsp; Abstract (writing) | **Architectural-heritage experts**: consulted separately<br><br>**Co-authors**: as listed in the DH 2026 abstract |
 | [07 FAIR assessments](07_fair-assessment/) | •&nbsp; Indicator-level assessments and the evidence for each (formal analysis)<br>•&nbsp; Supplementary specifications for the traditional-dance design: identifier policy draft and OAI-PMH provision (methodology)<br>•&nbsp; FAIR export, validation and publication of the Hansan Mosi archive (software) | — |
+| [08 Magoksa stone pagoda twin](08_magoksa-stone-pagoda-twin/) | •&nbsp; Transcription of the survey records and the data model (data curation, methodology)<br>•&nbsp; Knowledge graph, SHACL shapes, competency questions and inspection rule (methodology, formal analysis)<br>•&nbsp; Blender models and the surface exposure model (software, formal analysis)<br>•&nbsp; Bilingual explorer (software, visualisation)<br>•&nbsp; Case study (writing) | — (independent case study on published reports and open data) |
 
 ## Use of AI tools
 
@@ -27,6 +28,7 @@ Third-party material keeps its own terms:
 - **Hansan Mosi weaving records**: licence and rights per asset as stated in each record (`dcterms:license`, `hmv:IS_SUBJECT_TO_RIGHT`); names and images of practitioners are those published in the archive.
 - **Chunaengjeon capture** (4DGS excerpt and stills): recorded within the collaborative Chunaengjeon 4D project (partners in the table above); reuse beyond viewing requires permission.
 - **NEXUS reproducibility package**: prepared as supplementary material for the *Applied Sciences* article; CC BY 4.0, like the article.
+- **Magoksa pagoda records (08)**: values transcribed from the published survey reports, cited to document and page; no figures, drawings or photographs from the reports are reproduced. Climate data: ERA5 (Copernicus Climate Change Service) through the Open-Meteo API, CC BY 4.0.
 
 ## Funding
 

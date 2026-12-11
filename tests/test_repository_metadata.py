@@ -21,7 +21,7 @@ def test_licences_present():
 
 
 def test_every_project_is_documented():
-    assert len(PROJECTS) == 7
+    assert len(PROJECTS) == 8
     for p in PROJECTS:
         assert (p / "README.md").exists(), p.name
 
